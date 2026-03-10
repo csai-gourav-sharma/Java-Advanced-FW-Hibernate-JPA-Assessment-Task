@@ -1,0 +1,5 @@
+package com.capgemini.java_dev.framework.hibernate_customer_and_wallet_system.dao;
+
+public class CustomerDAO {
+
+}
